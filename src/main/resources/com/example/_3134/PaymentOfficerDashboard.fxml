@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="566.0" prefWidth="792.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example._3134.PaymentOfficerDashboardController">
+   <children>
+      <Label layoutX="192.0" layoutY="24.0" prefHeight="93.0" prefWidth="443.0" text="Payment Officer DashBoard" textFill="#1d12eb">
+         <font>
+            <Font size="36.0" />
+         </font>
+      </Label>
+      <Label layoutX="59.0" layoutY="161.0" prefHeight="28.0" prefWidth="108.0" text="Certificates">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Label layoutX="59.0" layoutY="225.0" prefHeight="28.0" prefWidth="108.0" text="Status">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Button layoutX="474.0" layoutY="370.0" mnemonicParsing="false" onAction="#SearchMarriageRecordButtonOA" prefHeight="43.0" prefWidth="202.0" text="Search Payment Record">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Button>
+      <Label layoutX="342.0" layoutY="260.0" prefHeight="28.0" prefWidth="108.0" text="Menu" textFill="#1a00ff">
+         <font>
+            <Font size="33.0" />
+         </font>
+      </Label>
+      <Button layoutX="137.0" layoutY="370.0" mnemonicParsing="false" onAction="#VerifyCertificateButtonOA" prefHeight="43.0" prefWidth="202.0" text="Verify Payment">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Button>
+      <Button layoutX="137.0" layoutY="449.0" mnemonicParsing="false" onAction="#UpdateProfileButtonOA" prefHeight="43.0" prefWidth="202.0" text="View Payment Details">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Button>
+      <Button layoutX="474.0" layoutY="449.0" mnemonicParsing="false" onAction="#LogoutDashboardButtonOA" prefHeight="43.0" prefWidth="202.0" text="Logout Dashboard">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Button>
+      <Label layoutX="231.0" layoutY="166.0" prefHeight="19.0" prefWidth="283.0" />
+      <Label layoutX="238.0" layoutY="230.0" prefHeight="19.0" prefWidth="283.0" />
+   </children>
+</AnchorPane>

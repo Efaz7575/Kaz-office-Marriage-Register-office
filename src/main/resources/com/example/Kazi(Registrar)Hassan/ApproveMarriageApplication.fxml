@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="539.0" prefWidth="601.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.kazioffice.KaziHassan.ApproveMarriageApplicationController">
+   <children>
+      <DatePicker layoutX="39.0" layoutY="431.0" onAction="#registrationDatePicker" promptText="Select registration date" />
+      <Button layoutX="121.0" layoutY="465.0" mnemonicParsing="false" onAction="#handleAPPROVEAPPLICATIONbutton" text="APPROVE APPLICATION" />
+      <Button layoutX="340.0" layoutY="463.0" mnemonicParsing="false" onAction="#handleClearFormbutton" text="Clear Form" />
+      <Label layoutX="173.0" layoutY="12.0" text="Approve Marriage Application">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Line endX="491.0" endY="-1.1444091796875E-5" layoutX="109.0" layoutY="50.0" startX="-108.99998474121094" startY="-1.1444091796875E-5" />
+      <Label layoutX="39.0" layoutY="413.0" text="Registration Date (Date of Marriage):" />
+      <Button layoutX="246.0" layoutY="499.0" mnemonicParsing="false" onAction="#handleBackToHomebutton" text="Back To Home" />
+      <ListView fx:id="documentsListView" layoutX="363.0" layoutY="307.0" prefHeight="88.0" prefWidth="195.0" />
+      <Button layoutX="366.0" layoutY="401.0" mnemonicParsing="false" text="Mark Selected as Verified" />
+      <Label layoutX="363.0" layoutY="289.0" text=" Document Verification" />
+      <CheckBox layoutX="369.0" layoutY="435.0" mnemonicParsing="false" text="All documents verified" />
+      <Label layoutX="48.0" layoutY="66.0" text="Choose a pending application" />
+      <ListView fx:id="pendingapplicationlistview" layoutX="46.0" layoutY="93.0" prefHeight="46.0" prefWidth="522.0" />
+      <Label layoutX="48.0" layoutY="150.0" text="BRIDE DETAILS" />
+      <Label layoutX="350.0" layoutY="150.0" text="GROOM DETAILS" />
+      <Label layoutX="54.0" layoutY="280.0" text="WITNESS INFORMATION" />
+      <TextArea fx:id="WITNESSINFORMATIONtextarea" layoutX="46.0" layoutY="298.0" prefHeight="114.0" prefWidth="200.0" />
+      <TextArea layoutX="350.0" layoutY="171.0" prefHeight="94.0" prefWidth="200.0" />
+      <Label layoutX="363.0" layoutY="177.0" text="Full Name:" />
+      <Label layoutX="365.0" layoutY="197.0" text="Age:" />
+      <Label layoutX="364.0" layoutY="218.0" text="Id Proof:" />
+      <TextArea layoutX="50.0" layoutY="171.0" prefHeight="94.0" prefWidth="200.0" />
+      <Label layoutX="58.0" layoutY="177.0" text="Full Name:" />
+      <Label layoutX="58.0" layoutY="197.0" text="Age:" />
+      <Label layoutX="59.0" layoutY="218.0" text="Id Proof:" />
+      <Label layoutX="52.0" layoutY="307.0" text="Witness 1 Name" />
+      <Label layoutX="52.0" layoutY="334.0" text="Witness 1 ID:" />
+      <Label layoutX="52.0" layoutY="386.0" text="Witness 2 ID:" />
+      <Label layoutX="52.0" layoutY="362.0" text="Witness 2 Name:" />
+   </children>
+</AnchorPane>

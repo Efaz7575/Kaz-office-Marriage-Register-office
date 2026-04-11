@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="709.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.kazioffice.RecordsOfficerHassan.EditDraftApplicationController">
+   <children>
+      <Label layoutX="215.0" layoutY="10.0" text="Edit Draft Application">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Label layoutX="25.0" layoutY="52.0" text="BRIDE INFORMATION">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="300.0" layoutY="89.0" text="Father's Name:" />
+      <Label layoutX="24.0" layoutY="156.0" text="Date of Birth:" />
+      <Label layoutX="301.0" layoutY="156.0" text="Phone Number:" />
+      <Label layoutX="15.0" layoutY="123.0" text="Mother's Name:" />
+      <Label layoutX="300.0" layoutY="123.0" text="National ID:" />
+      <Label layoutX="39.0" layoutY="89.0" text="Full Name:" />
+      <Label layoutX="50.0" layoutY="191.0" text="Address:" />
+      <Label layoutX="22.0" layoutY="221.0" text="GROOM INFORMATION">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="53.0" layoutY="346.0" text="Address:" />
+      <Label layoutX="302.0" layoutY="310.0" text="Phone Number:" />
+      <Label layoutX="34.0" layoutY="310.0" text="Date of Birth:" />
+      <Label layoutX="302.0" layoutY="283.0" text="National ID:" />
+      <Label layoutX="18.0" layoutY="283.0" text="Mother's Name:" />
+      <Label layoutX="302.0" layoutY="256.0" text="Father's Name:" />
+      <Label layoutX="42.0" layoutY="254.0" text="Full Name:" />
+      <DatePicker fx:id="brideDobPicker" layoutX="104.0" layoutY="152.0" />
+      <DatePicker fx:id="groomDobPicker" layoutX="110.0" layoutY="308.0" />
+      <TextField fx:id="brideNameField" layoutX="104.0" layoutY="85.0" />
+      <TextField fx:id="groomPhoneField" layoutX="398.0" layoutY="306.0" />
+      <TextField fx:id="groomNidField" layoutX="398.0" layoutY="279.0" />
+      <TextField fx:id="groomFatherField" layoutX="398.0" layoutY="250.0" />
+      <TextField layoutX="110.0" layoutY="243.0" onAction="#groomNameField" />
+      <TextField fx:id="brideAddressField" layoutX="101.0" layoutY="186.0" prefHeight="26.0" prefWidth="440.0" />
+      <TextField fx:id="brideMotherField" layoutX="105.0" layoutY="119.0" />
+      <TextField fx:id="bridePhoneField" layoutX="390.0" layoutY="152.0" />
+      <TextField fx:id="brideNidField" layoutX="385.0" layoutY="119.0" />
+      <TextField fx:id="brideFatherField" layoutX="385.0" layoutY="85.0" />
+      <TextField fx:id="groomAddressField" layoutX="105.0" layoutY="342.0" prefHeight="26.0" prefWidth="446.0" />
+      <TextField fx:id="groomMotherField" layoutX="110.0" layoutY="279.0" />
+      <TextField fx:id="witness1NameField" layoutX="104.0" layoutY="380.0" />
+      <TextField fx:id="witness2NidField" layoutX="376.0" layoutY="416.0" />
+      <TextField fx:id="witness1NidField" layoutX="376.0" layoutY="380.0" />
+      <TextField fx:id="witness2NameField" layoutX="104.0" layoutY="416.0" />
+      <Label layoutX="9.0" layoutY="420.0" text="Witness 2 Name:" />
+      <Label layoutX="10.0" layoutY="384.0" text="Witness 1 Name:" />
+      <Label layoutX="294.0" layoutY="420.0" text="Witness 2 NID:" />
+      <Label layoutX="292.0" layoutY="384.0" text="Witness 1 NID:" />
+      <Button layoutX="292.0" layoutY="524.0" mnemonicParsing="false" onAction="#handleBrideNIDReplacebutton" text="Replace" />
+      <Button layoutX="288.0" layoutY="625.0" mnemonicParsing="false" onAction="#handleDISCARDCHANGESbutton" text="DISCARD CHANGES" />
+      <Button layoutX="284.0" layoutY="562.0" mnemonicParsing="false" onAction="#handlegroomNIDReplacebutton" text="Replace" />
+      <Button layoutX="363.0" layoutY="562.0" mnemonicParsing="false" onAction="#handlegroomNIDViewbutton" text="View" />
+      <Button layoutX="364.0" layoutY="524.0" mnemonicParsing="false" onAction="#handlebrideNIDViewbutton" text="View" />
+      <Button layoutX="97.0" layoutY="625.0" mnemonicParsing="false" onAction="#handleSAVEDRAFTbutton" text="SAVE DRAFT" />
+      <Button layoutX="426.0" layoutY="625.0" mnemonicParsing="false" onAction="#handleDELETEDRAFTbutton" text="DELETE DRAFT" />
+      <Button layoutX="189.0" layoutY="625.0" mnemonicParsing="false" onAction="#handleSAVEASNEWbutton" text="SAVE AS NEW" />
+      <Button layoutX="267.0" layoutY="669.0" mnemonicParsing="false" onAction="#handleBackToHomebutton" text="Back To Home" />
+      <TextField layoutX="117.0" layoutY="562.0" />
+      <TextField layoutX="110.0" layoutY="524.0" />
+      <Label layoutX="8.0" layoutY="528.0" text="Bride NID Copy:" />
+      <Label layoutX="3.0" layoutY="566.0" text="Groom NID Copy:" />
+      <DatePicker fx:id="marriageDatePicker" layoutX="104.0" layoutY="454.0" />
+      <Label layoutX="9.0" layoutY="458.0" text="Marriage Date:" />
+   </children>
+</AnchorPane>
